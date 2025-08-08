@@ -1,0 +1,48 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.main{
+    background-color: gray;
+    font-size: 2rem;
+}
+span{
+    color: chartreuse;
+}
+.kid{
+    display: flex;
+    background-color:red;
+    gap: 1rem;
+    align-items: center;
+    height: 10vh;
+}
+.BG{
+    height: 20vh;
+    width: 30%;
+    background-color: gray;
+    padding: 5vh;
+    margin: 1rem;
+}
+.kid2{
+    display: flex;
+}
+.text{
+    width: 30%;
+}
+a{
+    text-decoration: none;
+}
+.kid3{
+    height: 100vh;
+    width: 40%;
+    background-color: gray;
+    padding: 2rem;
+    
+}
+.kid1{ 
+    display: flex;
+
+}
+h3{
+    color: red;
+}
